@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吴悠悠原野演绎甜蜜蜜_民谣现场与音乐故事_原野舞台演出资讯</title>
+<meta name="description" content="吴悠悠在原野演绎甜蜜蜜的现场故事，记录民谣歌手的草地舞台、改编细节与巡演资讯，提供演出排期、歌单解析与现场影像。">
+<meta name="keywords" content="吴悠悠原野演绎甜蜜蜜,民谣现场,原野舞台,甜蜜蜜改编,草地音乐会">
+<meta name="author" content="原野拾音">
+<meta property="og:title" content="吴悠悠原野演绎甜蜜蜜｜原野拾音">
+<meta property="og:description" content="跟随吴悠悠走进原野舞台，听一场关于甜蜜蜜的现场演绎与旋律故事。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-deep:#134a3d;
+  --brand-light:#d9efe8;
+  --accent:#e8894a;
+  --accent-soft:#fbe7d8;
+  --ink:#182422;
+  --ink-soft:#4a5b57;
+  --line:#cdded8;
+  --bg:#f4f9f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(19,74,61,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.28rem);}
+p{margin:0 0 1em;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,3vw,2rem);}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,249,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem clamp(1rem,3vw,2rem);max-width:var(--maxw);margin:0 auto;}
+.logo{
+  font-size:1.18rem;font-weight:800;color:var(--brand-deep);letter-spacing:.5px;white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#134a3d 0%,#1f6f5c 55%,#2f8f74 100%);
+  color:#eaf6f1;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,137,74,.30),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;gap:2rem;
+  grid-template-columns:1.15fr .85fr;align-items:center;
+  padding:clamp(2.2rem,6vw,4.6rem) 0;
+}
+.hero h1{color:#fff;text-shadow:0 2px 16px rgba(0,0,0,.18);}
+.hero .lead{font-size:1.06rem;color:#d7ece4;max-width:46ch;}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.1rem;}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .75rem;border-radius:999px;font-size:.82rem;color:#eaf6f1;letter-spacing:.4px;
+}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  cursor:pointer;border:0;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1405;box-shadow:0 8px 20px rgba(232,137,74,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(232,137,74,.45);color:#2a1405;}
+.btn-ghost{background:transparent;color:#eaf6f1;border:1.5px solid rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.28);
+  border:4px solid rgba(255,255,255,.14);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease;}
+.hero-figure:hover img{transform:scale(1.04);}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:62ch;margin-bottom:2rem;}
+.section-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+  display:block;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-soft);}
+
+/* stat strip */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.stat{text-align:center;}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:var(--brand-deep);}
+.stat span{font-size:.86rem;color:var(--ink-soft);}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 36px rgba(19,74,61,.16);border-color:var(--brand);}
+.card figure{margin:0;overflow:hidden;}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.card:hover figure img{transform:scale(1.05);}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;}
+.card-body p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem;}
+.tag{
+  font-size:.76rem;padding:.18rem .6rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:600;
+}
+.tag.alt{background:var(--accent-soft);color:#8c4a17;}
+
+/* filter */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1.5px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;margin-left:auto;
+  border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:.3rem .5rem .3rem 1rem;
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;color:var(--ink);outline:none;width:13ch;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.84rem;cursor:pointer;
+}
+.no-result{display:none;color:var(--ink-soft);padding:1rem 0;font-size:.95rem;}
+
+/* song list */
+.song-list{display:grid;gap:.9rem;}
+.song-item{
+  display:flex;align-items:center;gap:1rem;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:.9rem 1.1rem;transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.song-item:hover{border-color:var(--brand);box-shadow:var(--shadow);transform:translateX(4px);}
+.song-num{
+  width:38px;height:38px;flex:0 0 38px;border-radius:50%;background:var(--brand-light);
+  color:var(--brand-deep);display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.song-main{flex:1;min-width:0;}
+.song-main h3{font-size:1rem;margin:0 0 .15rem;}
+.song-main p{font-size:.86rem;color:var(--ink-soft);margin:0;}
+.like-btn{
+  border:1.5px solid var(--line);background:transparent;border-radius:999px;
+  padding:.32rem .85rem;font-size:.84rem;font-weight:700;color:var(--ink-soft);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;white-space:nowrap;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a04d12;}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;}
+.timeline::before{
+  content:"";position:absolute;left:6px;top:.5rem;bottom:.5rem;width:2px;
+  background:linear-gradient(var(--brand),var(--brand-light));
+}
+.timeline-item{position:relative;margin-bottom:1.6rem;}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand);
+}
+.timeline-item h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand-deep);}
+.timeline-item span{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.timeline-item p{font-size:.93rem;color:var(--ink-soft);margin:.3rem 0 0;}
+
+/* quote / about */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:2rem;align-items:center;}
+.about-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.about-grid figure img{aspect-ratio:3/4;object-fit:cover;}
+blockquote{
+  margin:0 0 1.2rem;padding:1rem 1.2rem;border-left:4px solid var(--accent);
+  background:var(--accent-soft);border-radius:0 12px 12px 0;color:#5d3a1c;font-size:.98rem;
+}
+.fact-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.55rem;}
+.fact-list li{
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.93rem;color:var(--ink-soft);
+}
+.fact-list li::before{content:"◆";color:var(--brand);font-size:.7rem;line-height:1.9;}
+
+/* faq */
+.faq{display:grid;gap:.8rem;}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:var(--brand);box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;color:var(--brand-deep);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:800;}
+.faq details[open] summary::after{content:"－";}
+.faq details p{margin:.7rem 0 0;font-size:.93rem;color:var(--ink-soft);}
+
+/* subscribe / cta */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#e9f5f0;border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#cfe6dd;margin:0;font-size:.95rem;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input{
+  flex:1;min-width:150px;border:0;border-radius:999px;padding:.72rem 1.1rem;font:inherit;font-size:.94rem;
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* footer */
+.site-footer{background:#0f3a30;color:#bcd8cf;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#bcd8cf;}
+.site-footer a:hover{color:var(--accent);}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.footer-bottom span{color:#8fb4a8;}
+
+/* top btn */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--accent);color:#2a1405;font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:0 8px 20px rgba(232,137,74,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .about-grid{grid-template-columns:1fr;}
+  .about-grid figure img{aspect-ratio:16/10;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    display:none;flex-direction:column;gap:.2rem;width:100%;
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.7rem clamp(1rem,3vw,2rem) 1rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .8rem;border-radius:10px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .song-item{flex-wrap:wrap;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr;}
+  html{font-size:15px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>原野拾音</a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#story" class="active">现场故事</a>
+      <a href="#songs">歌单解析</a>
+      <a href="#timeline">巡演足迹</a>
+      <a href="#about">歌手档案</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="badge-row">
+          <span class="badge">原野舞台</span>
+          <span class="badge">民谣现场</span>
+          <span class="badge">甜蜜蜜改编</span>
+        </div>
+        <h1>吴悠悠原野演绎甜蜜蜜</h1>
+        <p class="lead">傍晚六点的草地，风把麦浪压成一片柔软的海。吴悠悠抱着那把旧木吉他唱起《甜蜜蜜》，全场安静得只剩呼吸与和弦。这里记录每一次原野演绎的细节、改编思路与背后的故事。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#songs">查看现场歌单</a>
+          <a class="btn btn-ghost" href="#story">读现场故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=70" alt="吴悠悠在原野草地上抱着木吉他演唱甜蜜蜜的现场画面">
+      </figure>
+    </div>
+  </section>
+
+  <section aria-label="现场数据">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>128</b><span>原野现场场次</span></div>
+        <div class="stat"><b>36</b><span>城市巡演站</span></div>
+        <div class="stat"><b>18</b><span>甜蜜蜜演绎版本</span></div>
+        <div class="stat"><b>92%</b><span>观众合唱参与率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Story</span>
+        <h2>为什么要在原野里唱《甜蜜蜜》</h2>
+        <p>一段旋律，只有在合适的地方才会真正被听见。吴悠悠原野演绎甜蜜蜜的第一场，发生在秋季的稻田边。那天的风、湿度、听众的呼吸，都成了这次改编的一部分。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="吴悠悠在黄昏的户外舞台调整吉他音准的侧影">
+          </figure>
+          <div class="card-body">
+            <h3>把节拍交给风</h3>
+            <p>原野演绎最大的变量是风。吴悠悠把《甜蜜蜜》原本规整的四四拍改成略带摇摆的节奏，鼓点由口琴替代，让旋律像被风吹动的麦穗一样自然起伏。</p>
+            <div class="tag-row"><span class="tag">节奏改编</span><span class="tag alt">口琴</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=700&q=70" alt="开演前原野舞台上的音响与麦克风布置">
+          </figure>
+          <div class="card-body">
+            <h3>一台话筒的距离</h3>
+            <p>没有大型音响的加持，现场只保留两支电容话筒和一只小功率返送。吴悠悠刻意靠近观众席，把《甜蜜蜜》第一段的音量压到最低，逼着所有人安静下来。</p>
+            <div class="tag-row"><span class="tag">声场设计</span><span class="tag alt">近距离</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=700&q=70" alt="观众在草地上围坐聆听原野现场演出">
+          </figure>
+          <div class="card-body">
+            <h3>合唱从第三段开始</h3>
+            <p>在稻田专场里，她约定合唱只从第三段进入。这个小小的规则，让整首歌的情绪从独白过渡到共鸣，也成为吴悠悠原野演绎甜蜜蜜最标志性的开场方式。</p>
+            <div class="tag-row"><span class="tag">互动规则</span><span class="tag alt">合唱</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="songs">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Setlist</span>
+        <h2>吴悠悠原野演绎甜蜜蜜现场歌单</h2>
+        <p>以下是近期原野巡演中被讨论最多的曲目。点击标签可以筛选，搜索框支持按曲名或城市快速定位。每一首都有它的现场注脚。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="classic">经典改编</button>
+        <button class="chip" data-filter="folk">民谣自创</button>
+        <button class="chip" data-filter="interactive">互动型</button>
+        <div class="search-box">
+          <input type="search" id="songSearch" placeholder="搜索曲名或城市" aria-label="搜索曲名或城市">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="song-list" id="songList">
+        <article class="song-item" data-cat="classic" data-key="甜蜜蜜 稻田 苏州">
+          <span class="song-num">01</span>
+          <div class="song-main">
+            <h3>甜蜜蜜（稻田慢板版）</h3>
+            <p>苏州稻田专场 · 速度降至每分钟 68 拍，尾段加入一段即兴哼唱</p>
+          </div>
+          <button class="like-btn" data-like="236">♥ 喜欢 <b>236</b></button>
+        </article>
+
+        <article class="song-item" data-cat="interactive" data-key="甜蜜蜜 合唱 杭州">
+          <span class="song-num">02</span>
+          <div class="song-main">
+            <h3>甜蜜蜜（观众合唱版）</h3>
+            <p>杭州西溪草地 · 第三段起全场加入，副歌前留出四小节呼吸</p>
+          </div>
+          <button class="like-btn" data-like="311">♥ 喜欢 <b>311</b></button>
+        </article>
+
+        <article class="song-item" data-cat="classic" data-key="甜蜜蜜 木吉他 昆明">
+          <span class="song-num">03</span>
+          <div class="song-main">
+            <h3>甜蜜蜜（木吉他指弹版）</h3>
+            <p>昆明海埂草坪 · 去掉人声第一段，用指弹引入，让旋律先说话</p>
+          </div>
+          <button class="like-btn" data-like="178">♥ 喜欢 <b>178</b></button>
+        </article>
+
+        <article class="song-item" data-cat="folk" data-key="晚风拾音 原野 长沙">
+          <span class="song-num">04</span>
+          <div class="song-main">
+            <h3>晚风拾音</h3>
+            <p>长沙橘子洲草坪 · 吴悠悠自创曲目，作为甜蜜蜜的转场前奏</p>
+          </div>
+          <button class="like-btn" data-like="154">♥ 喜欢 <b>154</b></button>
+        </article>
+
+        <article class="song-item" data-cat="interactive" data-key="月亮下的稻田 合唱 南京">
+          <span class="song-num">05</span>
+          <div class="song-main">
+            <h3>月亮下的稻田</h3>
+            <p>南京六合稻田 · 观众举起手机微光形成星海，现场情绪最高点</p>
+          </div>
+          <button class="like-btn" data-like="402">♥ 喜欢 <b>402</b></button>
+        </article>
+
+        <article class="song-item" data-cat="folk" data-key="走出很远 原野 西安">
+          <span class="song-num">06</span>
+          <div class="song-main">
+            <h3>走出很远</h3>
+            <p>西安渭河滩 · 讲述离开城市回到原野的创作动机，结尾接回甜蜜蜜旋律</p>
+          </div>
+          <button class="like-btn" data-like="129">♥ 喜欢 <b>129</b></button>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的曲目，换个关键词或点击「全部」看看。</p>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Timeline</span>
+        <h2>原野演绎的巡演足迹</h2>
+        <p>从第一场稻田音乐会到今年秋季的收官站，吴悠悠把《甜蜜蜜》带去了不同的原野。每一次演绎都在推翻上一次的编排。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <span>2025 年 9 月 · 苏州</span>
+          <h3>首场稻田慢板</h3>
+          <p>原野演绎的计划从这里开始。当天气温偏低，吴悠悠临时把副歌降了半音，意外的沙哑成了这个版本的识别度。</p>
+        </div>
+        <div class="timeline-item">
+          <span>2026 年 4 月 · 杭州</span>
+          <h3>观众合唱规则确立</h3>
+          <p>西溪草地的专场中第一次明确“第三段才合唱”的规则。此后成为吴悠悠原野演绎甜蜜蜜的统一做法。</p>
+        </div>
+        <div class="timeline-item">
+          <span>2026 年 7 月 · 昆明</span>
+          <h3>纯器乐开场</h3>
+          <p>因为高原风沙，人声设备临时受限，吴悠悠改以指弹开场。这个版本后来被大量听众要求保留。</p>
+        </div>
+        <div class="timeline-item">
+          <span>2026 年 10 月 · 长沙</span>
+          <h3>与原野有关的自创串场</h3>
+          <p>《晚风拾音》被放进甜蜜蜜之前，形成一段完整的情绪铺垫，现场反馈最强烈的一段被收录进歌单。</p>
+        </div>
+        <div class="timeline-item">
+          <span>2026 年 11 月 · 南京</span>
+          <h3>星海与收官</h3>
+          <p>观众自发举光，主持方没有做任何引导。这一场也是今年原野演绎甜蜜蜜巡演的原野收官站。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Profile</span>
+        <h2>关于吴悠悠与她的原野</h2>
+        <p>吴悠悠，独立民谣创作者。她的创作大多发生在户外，把田野、河滩、草坪当作天然录音棚。对她来说，《甜蜜蜜》不是翻唱任务，而是一种与听众沟通的方式。</p>
+      </div>
+
+      <div class="about-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="独立民谣创作者吴悠悠在户外草地上微笑的近景照">
+        </figure>
+        <div>
+          <blockquote>“歌不用唱得多大声，风吹过来的时候，它自己会找到愿意听的人。”——吴悠悠谈原野演绎甜蜜蜜的初衷。</blockquote>
+          <p>吴悠悠的现场很少设置提词器，也不依赖完整伴奏带。她习惯根据当天的光线、风向与人数即兴调整曲目顺序，因此每一场原野演绎都独一无二。</p>
+          <p>在过去两年的现场中，她积累了大量关于户外演出的小经验：如何在没有棚顶的场地控制人声回声、如何让木吉他适应湿度变化、如何用最简单的方式带领陌生人一起唱完一首《甜蜜蜜》。</p>
+          <ul class="fact-list">
+            <li>擅长将经典旋律改写成户外友好的慢板节奏。</li>
+            <li>现场配器以木吉他、口琴、木箱鼓为主，轻装出行。</li>
+            <li>坚持原野演出不设围栏，让听众自由选择聆听距离。</li>
+            <li>所有巡演歌单均由现场实际演绎整理，不做后期修音替换。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="现场评论">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2>来自草地的几句话</h2>
+        <p>听众留下的片段，往往比官方介绍更能说明现场是什么样子。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>“第一次觉得《甜蜜蜜》可以这么安静”</h3>
+            <p>苏州站听众小林说，整首歌几乎没什么高音，但副歌响起时周围几十个人一起轻轻跟着唱，那种感觉很难用语言形容。</p>
+            <div class="tag-row"><span class="tag">苏州</span><span class="tag alt">慢板</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>“第三段合唱的规则太聪明了”</h3>
+            <p>杭州站听众阿哲提到，合唱延迟进入把原本可能很乱的现场控制得很好，情绪是一层层被推上去的。</p>
+            <div class="tag-row"><span class="tag">杭州</span><span class="tag alt">合唱</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于原野演绎的常见问题</h2>
+        <p>如果你正准备去一场草地音乐会，下面这些答案或许能帮你少走些弯路。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>原野演出遇到下雨怎么办？</summary>
+          <p>吴悠悠团队会在开演前两小时根据天气决定是否顺延。若遇小雨，通常取消电声设备、只保留木吉他与话筒；大雨则整体改期，已购票听众可直接顺延到下一站。</p>
+        </details>
+        <details>
+          <summary>《甜蜜蜜》每个城市唱得都不一样，是因为临场发挥吗？</summary>
+          <p>不完全。编排框架是固定的，变化主要来自速度、配器与合唱进入的时点。这些变量会随现场风向、场地反射和观众人数调整，所以每次原野演绎都会有细微差别。</p>
+        </details>
+        <details>
+          <summary>带孩子或者带宠物去原野现场合适吗？</summary>
+          <p>大多数草坪专场欢迎家庭同行，但考虑到现场需要保持安静，建议提前告知孩子合唱开始的时间段。部分稻田场地不允许宠物进入，以各站公告为准。</p>
+        </details>
+        <details>
+          <summary>现场歌单会提前公布吗？</summary>
+          <p>会公布大致顺序，但吴悠悠习惯根据当天状态临时调整。演出结束后，实际演绎版本会同步更新到本页的歌单列表，便于听重复盘的听众对照。</p>
+        </details>
+        <details>
+          <summary>可以现场录音或直播吗？</summary>
+          <p>拍照与短视频记录是允许的，但请不要使用专业收音设备，也不建议全程直播。原野演出的声场依赖安静的环境，过度的收音动作会影响周围人。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅原野演出排期</h2>
+          <p>留下邮箱，下一场吴悠悠原野演绎甜蜜蜜的时间、地点与歌单变动会第一时间送达。</p>
+        </div>
+        <form class="form-row" id="subForm">
+          <input type="email" id="subEmail" placeholder="请输入邮箱" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅排期</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>原野拾音</h3>
+        <p style="font-size:.9rem;max-width:38ch;">记录吴悠悠原野演绎甜蜜蜜的每一场现场，整理歌单、改编思路与巡演资讯，让草地上的旋律被更多人听见。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="footer-links">
+          <li><a href="#story">现场故事</a></li>
+          <li><a href="#songs">歌单解析</a></li>
+          <li><a href="#timeline">巡演足迹</a></li>
+          <li><a href="#about">歌手档案</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <ul class="footer-links">
+          <li><a href="#join">加入我们</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#songs">现场歌单</a></li>
+          <li><a href="#story">原野舞台</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 原野拾音 · 吴悠悠原野演绎甜蜜蜜现场记录</span>
+      <span>内容更新时间：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MusicGroup",
+  "name":"吴悠悠",
+  "genre":["民谣","现场音乐"],
+  "description":"独立民谣创作者，长期进行原野舞台演出，代表现场为吴悠悠原野演绎甜蜜蜜。",
+  "url":"https://example.com/wuyouyou-original-sweet-honey",
+  "event":[
+    {
+      "@type":"MusicEvent",
+      "name":"吴悠悠原野演绎甜蜜蜜·南京收官站",
+      "startDate":"2026-11-21",
+      "location":{"@type":"Place","name":"南京六合稻田原野舞台"},
+      "performer":{"@type":"MusicGroup","name":"吴悠悠"}
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"原野拾音",
+  "url":"https://example.com/",
+  "description":"记录吴悠悠原野演绎甜蜜蜜的现场故事、歌单与巡演资讯。"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    });
+  });
+
+  /* 歌单筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('#songList .song-item');
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('songSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var catOk = (currentFilter === 'all') || item.dataset.cat === currentFilter;
+      var kwOk = !kw || item.dataset.key.toLowerCase().indexOf(kw) > -1 || item.innerText.toLowerCase().indexOf(kw) > -1;
+      if(catOk && kwOk){ item.style.display = ''; shown++; }
+      else { item.style.display = 'none'; }
+    });
+    noResult.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.dataset.filter;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var num = parseInt(btn.dataset.like, 10);
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      num += liked ? 1 : -1;
+      btn.innerHTML = (liked ? '♥ 已喜欢 ' : '♥ 喜欢 ') + '<b>' + num + '</b>';
+    });
+  });
+
+  /* 订阅提示 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!email || email.indexOf('@') < 1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，下一场排期会发送到你的邮箱');
+    document.getElementById('subEmail').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+    /* 导航高亮 */
+    var links = nav.querySelectorAll('a[href^="#"]');
+    var pos = window.scrollY + 120;
+    var activeId = '';
+    document.querySelectorAll('main section[id]').forEach(function(sec){
+      if(sec.offsetTop <= pos){ activeId = sec.id; }
+    });
+    links.forEach(function(l){
+      l.classList.toggle('active', l.getAttribute('href') === '#' + activeId);
+    });
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
