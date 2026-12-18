@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>玖玖玖久久九_玖玖玖久久九品牌故事_玖玖玖久久九生活方式</title>
+<meta name="description" content="玖玖玖久久九官方品牌站，分享玖玖玖久久九的品牌理念、创作历程、作品系列与长期主义生活方式，提供玖玖玖久久九资讯与交流入口。">
+<meta name="keywords" content="玖玖玖久久九,玖玖玖久久九品牌,玖玖玖久久九故事,玖玖玖久久九系列">
+<link rel="canonical" href="https://www.jiujiujiujiujiu9.example/">
+<meta property="og:title" content="玖玖玖久久九_玖玖玖久久九品牌故事_玖玖玖久久九生活方式">
+<meta property="og:description" content="玖玖玖久久九官方品牌站，记录品牌理念、系列作品与创作者生态，呈现稳定而长久的日常美学。">
+<meta property="og:type" content="website">
+<meta property="theme-color" content="#1f3d63">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1f3d63;
+  --primary-2:#2f5a8c;
+  --accent:#d08b3f;
+  --ink:#17202b;
+  --muted:#5a6676;
+  --line:#dfe5ed;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,32,43,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--max));margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.7em 1.2em;z-index:200;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(245,248,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.08em;color:var(--primary);display:flex;align-items:center;gap:.5rem}
+.logo::before{content:"9";display:grid;place-items:center;width:2rem;height:2rem;background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#fff;border-radius:10px;font-size:1rem;letter-spacing:0}
+.nav-toggle{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;cursor:pointer;color:var(--primary);font-weight:700}
+.nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.nav a{padding:.4rem .75rem;border-radius:9px;color:var(--muted);font-size:.95rem;transition:background .2s,color .2s}
+.nav a:hover,.nav a:focus-visible{background:#e6eef8;color:var(--primary);outline:none}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--accent)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#17324f 0%,#1f3d63 45%,#2f5a8c 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 15%,rgba(208,139,63,.35),transparent 45%)}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:4.5rem 0;width:min(92%,var(--max));margin:0 auto}
+.hero h1{font-size:clamp(2rem,4.2vw,3.2rem);letter-spacing:.04em;margin-bottom:.5em}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.18rem);color:#dfe9f6;max-width:34em}
+.pill{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:.25em .9em;border-radius:999px;font-size:.85rem;letter-spacing:.1em;margin-bottom:1rem}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-block;padding:.8em 1.6em;border-radius:999px;font-weight:700;transition:transform .2s,box-shadow .2s,background .2s;border:1px solid transparent;cursor:pointer}
+.btn-primary{background:var(--accent);color:#1b1206}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(208,139,63,.4)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #ffd79a;outline-offset:2px}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.2)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2rem 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
+.stat strong{display:block;font-size:1.6rem;color:var(--primary);letter-spacing:.02em}
+.stat span{font-size:.9rem;color:var(--muted)}
+
+/* Sections */
+section.block{padding:3.6rem 0}
+.sec-head{max-width:44em;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.5rem,2.6vw,2.1rem);color:var(--primary)}
+.sec-head p{color:var(--muted);margin:0}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.16em;font-size:.8rem;text-transform:uppercase}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.1rem;color:var(--primary)}
+.card-body p{font-size:.95rem;color:var(--muted);margin-bottom:.9rem}
+.tag{display:inline-block;font-size:.78rem;color:var(--primary-2);background:#e8f0fa;border-radius:999px;padding:.1em .8em;margin-bottom:.6rem;align-self:flex-start}
+.card-meta{margin-top:auto;display:flex;gap:.8rem;align-items:center;font-size:.85rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.8rem}
+.like-btn,.fav-btn{margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25em .8em;cursor:pointer;color:var(--muted);font-size:.82rem;transition:.2s}
+.like-btn:hover,.fav-btn:hover{border-color:var(--primary);color:var(--primary)}
+.like-btn.active{background:#fdf1e1;border-color:var(--accent);color:#8a5516}
+.fav-btn.active{background:#e8f0fa;border-color:var(--primary-2);color:var(--primary)}
+
+/* Filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45em 1.1em;cursor:pointer;font-size:.9rem;color:var(--muted);transition:.2s}
+.chip:hover{border-color:var(--primary-2);color:var(--primary)}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.search-box{margin-left:auto;display:flex;gap:.5rem;align-items:center}
+.search-box input{border:1px solid var(--line);border-radius:999px;padding:.55em 1.1em;min-width:14rem;background:#fff;color:var(--ink)}
+.search-box input:focus{outline:2px solid var(--primary-2);border-color:transparent}
+.result-note{font-size:.9rem;color:var(--muted);margin:0 0 1rem}
+.no-result{display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:2rem;text-align:center;color:var(--muted)}
+
+/* Story */
+.story-media{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.story-media img{aspect-ratio:5/4;object-fit:cover}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{position:relative;padding-left:1.6rem;padding-bottom:1.3rem;border-left:2px solid var(--line);margin-left:.4rem}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid #fff}
+.timeline strong{color:var(--primary);display:block}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;transition:box-shadow .2s}
+.faq details:hover{box-shadow:0 6px 18px rgba(23,32,43,.06)}
+.faq summary{cursor:pointer;font-weight:700;color:var(--primary);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--accent);font-weight:800}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:.8rem 0 0;color:var(--muted);font-size:.95rem}
+
+/* Join */
+.join{background:linear-gradient(140deg,#1f3d63,#2f5a8c);color:#fff;border-radius:24px;padding:2.6rem 2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.join h2{color:#fff}
+.join p{color:#dbe6f4}
+.join-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.join-form input{flex:1;min-width:11rem;border:0;border-radius:999px;padding:.8em 1.2em;color:var(--ink)}
+.join-form input:focus{outline:2px solid var(--accent)}
+.join-note{font-size:.85rem;color:#c3d4e8;margin-top:.8rem;min-height:1.4em}
+
+/* Footer */
+.site-footer{background:#122538;color:#b9c9da;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#b9c9da;display:block;padding:.2rem 0;font-size:.92rem;transition:color .2s}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa4ba}
+
+/* Floating */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7em 1.4em;border-radius:999px;opacity:0;pointer-events:none;transition:.3s;z-index:300;font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:150}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent);color:#1b1206}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.5rem 0}
+  .hero-figure{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:.6rem 5%;gap:.2rem;display:none;box-shadow:0 12px 24px rgba(23,32,43,.1)}
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem}
+  section.block{padding:2.6rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .join{grid-template-columns:1fr;padding:2rem 1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;min-width:0}
+  .hero-actions .btn{flex:1;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"玖玖玖久久九",
+  "alternateName":"玖玖玖久久九品牌",
+  "url":"https://www.jiujiujiujiujiu9.example/",
+  "logo":"https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=80",
+  "description":"玖玖玖久久九官方品牌站，记录玖玖玖久久九的品牌理念、系列作品与长期主义生活方式。",
+  "sameAs":["https://www.jiujiujiujiujiu9.example/about"],
+  "@graph":[{
+    "@type":"WebSite",
+    "name":"玖玖玖久久九",
+    "url":"https://www.jiujiujiujiujiu9.example/",
+    "inLanguage":"zh-CN"
+  }]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="玖玖玖久久九首页">玖玖玖久久九</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#story">品牌故事</a>
+      <a href="#series">作品系列</a>
+      <a href="#journal">品牌日志</a>
+      <a href="#people">创作者</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div id="top"></div>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="hero-inner">
+    <div>
+      <span class="pill">品牌官方站点 · 长期主义</span>
+      <h1 id="heroTitle">玖玖玖久久九，把时间做成可被感知的日常</h1>
+      <p class="lead">玖玖玖久久九是一个围绕“长久”展开创作与生活的品牌。我们相信，真正值得反复使用的物件、值得反复阅读的文字、值得反复回访的关系，都来自对细节的耐心。玖玖玖久久九以稳定品控、可持续材料与开放创作者生态，陪伴每一位在意长期价值的人，把循环往复的九百九十九个日常，过成一件完整作品。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#series">浏览玖玖玖久久九系列</a>
+        <a class="btn btn-ghost" href="#story">了解品牌理念</a>
+      </div>
+    </div>
+    <div class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80" alt="玖玖玖久久九品牌场景：晨光穿过林间，呈现长久与稳定的自然意象" loading="eager" width="1200" height="900">
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="stats" aria-label="玖玖玖久久九品牌数据">
+    <div class="stat"><strong>999</strong><span>日循环创作计划</span></div>
+    <div class="stat"><strong>12</strong><span>玖玖玖久久九产品系列</span></div>
+    <div class="stat"><strong>68</strong><span>合作创作者</span></div>
+    <div class="stat"><strong>14</strong><span>城市线下体验点</span></div>
+  </div>
+</div>
+
+<section class="block" id="story" aria-labelledby="storyTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Brand Story</span>
+      <h2 id="storyTitle">玖玖玖久久九：从一个数字循环开始的品牌</h2>
+      <p>品牌名取自“九九九”与“久久九”的叠合，既是对循环往复的思考，也是对长久陪伴的承诺。</p>
+    </div>
+    <div class="grid-2">
+      <div class="story-media">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80" alt="玖玖玖久久九品牌工作室桌面，木质工具与设计草稿体现耐心打磨的过程" loading="lazy" width="1000" height="800">
+      </div>
+      <div>
+        <p>玖玖玖久久九最早是一次个人实验：用九百九十九天，记录同一件家具在真实生活里的磨损、颜色变化与使用习惯。实验结束后，参与者发现，物件真正的价值不在开箱第一天，而在第三百天你不再需要为它操心。这份观察后来成为玖玖玖久久九的品牌起点。</p>
+        <p>今天的玖玖玖久久九，已从单一器物扩展到生活方式、内容出版与社区共创。我们的设计遵循三条原则：结构先于装饰，材料诚实可追溯，维修比更换更容易。团队坚持在每一批次出货前，由不同岗位的成员轮流试用，并在品牌日志里公开试用记录，包括不完美的部分。</p>
+        <p>我们并不追求“爆款”，而是追求“复购的理由”。玖玖玖久久九希望用户买到的不是一时的新鲜，而是可以安心用很多年的东西；也希望创作者在这里获得稳定的表达渠道，而不是追逐热点的压力。</p>
+        <ul class="timeline">
+          <li><strong>2021 · 起点</strong>九百九十九天循环记录实验完成，形成玖玖玖久久九最初的材料手册。</li>
+          <li><strong>2023 · 系列化</strong>推出日常、办公、户外三条产品线，建立可维修配件体系。</li>
+          <li><strong>2025 · 社区化</strong>开放创作者计划，玖玖玖久久九共创作品首次落地十四座城市体验点。</li>
+          <li><strong>2026 · 长期计划</strong>启动“久久九”十年质保计划，覆盖核心结构与配件供应承诺。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="series" aria-labelledby="seriesTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Collections</span>
+      <h2 id="seriesTitle">玖玖玖久久九作品系列</h2>
+      <p>从日常器物到长期项目，玖玖玖久久九用不同系列回应对时间、空间与人的理解。可按标签筛选，也可直接搜索系列名称。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="系列标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="daily">日常</button>
+        <button class="chip" data-filter="work">办公</button>
+        <button class="chip" data-filter="outdoor">户外</button>
+        <button class="chip" data-filter="project">长期项目</button>
+      </div>
+      <div class="search-box">
+        <label class="skip" for="seriesSearch">搜索玖玖玖久久九系列</label>
+        <input id="seriesSearch" type="search" placeholder="搜索系列，如：灯、收纳…" autocomplete="off">
+      </div>
+    </div>
+    <p class="result-note" id="resultNote" aria-live="polite"></p>
+
+    <div class="grid-3" id="seriesGrid">
+      <article class="card" data-tag="daily" data-keywords="日常 器物 灯 收纳 桌面">
+        <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=800&q=80" alt="玖玖玖久久九日常系列桌面收纳盒与台灯" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="tag">日常</span>
+          <h3>玖玖玖久久九 · 日常收纳系列</h3>
+          <p>以可拆卸隔板与哑光涂层为核心，让桌面在年内不同阶段都能重新组织。收纳盒底部留有标签槽，方便家庭共享使用。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" data-count="128">赞 128</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="work" data-keywords="办公 书写 桌面 文具 记录">
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="玖玖玖久久九办公系列笔记本与书写工具" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="tag">办公</span>
+          <h3>玖玖玖久久九 · 书写记录系列</h3>
+          <p>为长时间书写者设计的横线排版与顺滑纸张，封面采用耐折材质，鼓励把想法写下来，而不是留在碎片化的屏幕里。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" data-count="96">赞 96</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="outdoor" data-keywords="户外 露营 便携 保温 折叠">
+        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=80" alt="玖玖玖久久九户外系列便携折叠装备在营地使用" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="tag">户外</span>
+          <h3>玖玖玖久久九 · 轻量户外系列</h3>
+          <p>针对周末短途出行，压缩体积但不牺牲手感。所有扣件均可单独更换，避免一处损坏让整套装备退役。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" data-count="174">赞 174</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="project" data-keywords="长期项目 耐久 修复 质保 十年">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="玖玖玖久久九长期项目修复工作台与配件盒" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="tag">长期项目</span>
+          <h3>玖玖玖久久九 · 久久九修复计划</h3>
+          <p>面向使用超过三年的玖玖玖久久九物件提供检修、配件更换与表面翻新。维修记录将匿名汇入品牌材料数据库，反复验证耐久设计。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" data-count="211">赞 211</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="daily" data-keywords="日常 咖啡 杯 陶瓷 手工">
+        <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=80" alt="玖玖玖久久九日常系列陶瓷杯与桌面晨间光线" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="tag">日常</span>
+          <h3>玖玖玖久久九 · 晨间器皿系列</h3>
+          <p>低釉面处理便于清洁，杯壁厚度经过多轮手感测试。我们更关注它在第三百次使用后是否依然让人愿意拿起。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" data-count="143">赞 143</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="work" data-keywords="办公 声音 耳机 专注 白噪音">
+        <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800&q=80" alt="玖玖玖久久九办公系列专注声景装置与工作台" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="tag">办公</span>
+          <h3>玖玖玖久久九 · 专注声景系列</h3>
+          <p>与声音创作者合作录制的长时环境音，配合线下体验点的定时播放，帮助办公空间建立稳定的专注节奏。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" data-count="87">赞 87</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="no-result" id="noResult">没有找到匹配的玖玖玖久久九系列，请尝试其他关键词或切换标签。</div>
+  </div>
+</section>
+
+<section class="block" id="journal" aria-labelledby="journalTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Journal</span>
+      <h2 id="journalTitle">玖玖玖久久九品牌日志与资讯</h2>
+      <p>记录材料测试、用户回访、线下活动与团队日常，让玖玖玖久久九的每一条公开信息都能经得起回看。</p>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80" alt="玖玖玖久久九线下体验点的开放办公与展示空间" loading="lazy" width="900" height="560">
+        <div class="card-body">
+          <span class="tag">活动资讯</span>
+          <h3>十四城体验点同步开放“旧物新生”工坊</h3>
+          <p>自2026年12月起，玖玖玖久久九在十四座城市的体验点开放月度修复工坊。参与者可携带使用一年以上的玖玖玖久久九物件，由驻点技师带领完成清洁、紧固与表面养护。工坊不收取工时费，仅按实际更换的配件计费。我们希望通过可参与的维修过程，让“用久一点”成为具体动作，而不是一句口号。</p>
+          <div class="card-meta">
+            <span>2026-12-01</span>
+            <button class="like-btn" type="button" data-count="64">赞 64</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=900&q=80" alt="玖玖玖久久九材料实验室中的可持续材料样本" loading="lazy" width="900" height="560">
+        <div class="card-body">
+          <span class="tag">材料观察</span>
+          <h3>玖玖玖久久九材料手册更新：再生铝与高密度木纤维</h3>
+          <p>本季玖玖玖久久九材料手册新增两种主材。再生铝来自消费后回收渠道，经二次提纯后用于收纳系列骨架，硬度稳定且便于回收；高密度木纤维用于办公系列面板，表面处理采用低挥发性涂层，在封闭办公环境中气味更轻。团队对两种材料分别完成了二百次开合与摩擦测试，并公开了测试记录摘要。</p>
+          <div class="card-meta">
+            <span>2026-11-18</span>
+            <button class="like-btn" type="button" data-count="78">赞 78</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80" alt="玖玖玖久久九创作者在工作室中整理草图" loading="lazy" width="900" height="560">
+        <div class="card-body">
+          <span class="tag">共创进展</span>
+          <h3>玖玖玖久久九创作者计划迎来第六十八位合作者</h3>
+          <p>从独立设计师到声音采集者，玖玖玖久久九创作者计划的成员类型越来越多元。新加入的合作者将参与2027年春季“循环日常”主题系列，围绕可拆解、可替换、可修复三个关键词展开。每位合作者在项目结束后会发布一份过程记录，让创作决策与试错都被看见，形成可复用的经验库。</p>
+          <div class="card-meta">
+            <span>2026-11-05</span>
+            <button class="like-btn" type="button" data-count="53">赞 53</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=900&q=80" alt="玖玖玖久久九团队在明亮办公区讨论产品细节" loading="lazy" width="900" height="560">
+        <div class="card-body">
+          <span class="tag">用户回访</span>
+          <h3>三百位老用户的两年使用报告</h3>
+          <p>玖玖玖久久九对三百位使用超过两年的用户进行了回访，重点询问磨损部位、清洁频率与继续使用的意愿。结果显示，结构连接处是最需要优化的地方，团队已据此调整下一代收纳系列的卡扣厚度。回访中提到的清洁便利性问题，也促成了表面涂层配方的更新。</p>
+          <div class="card-meta">
+            <span>2026-10-22</span>
+            <button class="like-btn" type="button" data-count="91">赞 91</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="people" aria-labelledby="peopleTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Creators</span>
+      <h2 id="peopleTitle">玖玖玖久久九背后的创作者</h2>
+      <p>玖玖玖久久九由一群在意细节的人共同完成，他们来自设计、材料、内容与社区运营的不同岗位。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80" alt="玖玖玖久久九设计负责人林砚在产品评审现场" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="tag">设计</span>
+          <h3>林砚 · 设计负责人</h3>
+          <p>负责玖玖玖久久九产品线的结构与体验设计，坚持“先解决下一步，再考虑第一步”的评审顺序。相信好设计应该让用户在第二年被忘记。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" data-count="42">赞 42</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=80" alt="玖玖玖久久九材料研究员苏禾在实验室记录测试数据" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="tag">材料</span>
+          <h3>苏禾 · 材料研究员</h3>
+          <p>主导玖玖玖久久九材料手册的编写与更新，负责再生材料的适配测试。她认为材料的诚实，是品牌长期信誉的底座。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" data-count="37">赞 37</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80" alt="玖玖玖久久九内容主理人周未在社群分享会现场" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="tag">内容</span>
+          <h3>周未 · 内容主理人</h3>
+          <p>策划玖玖玖久久九品牌日志与线下分享，擅长把复杂的使用反馈整理成可读的叙述，让社区成员参与讨论并留下记录。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" data-count="45">赞 45</button>
+            <button class="fav-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faqTitle">关于玖玖玖久久九的常见问题</h2>
+      <p>点击问题展开查看，如需进一步了解可前往“加入我们”区域留下联系方式。</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>玖玖玖久久九的“久久九”是什么含义？</summary>
+        <p>“久久九”指向玖玖玖久久九的十年长期计划：核心结构与关键配件在十年内保证可获取，让用户不必因为一个小零件损坏而更换整件物品。</p>
+      </details>
+      <details>
+        <summary>如何参加玖玖玖久久九的修复工坊？</summary>
+        <p>十四座城市体验点每月开放一次，用户可通过线下登记预约。携带使用一年以上的玖玖玖久久九物件即可参与，工坊不收取工时费，配件按实际更换计费。</p>
+      </details>
+      <details>
+        <summary>玖玖玖久久九的创作者计划如何申请？</summary>
+        <p>计划面向设计、材料、内容、社区运营等方向的独立创作者。申请时需要提交一份与“长久使用”相关的项目说明，入选后将获得项目支持与过程记录发布机会。</p>
+      </details>
+      <details>
+        <summary>玖玖玖久久九系列产品在哪里可以体验？</summary>
+        <p>线下体验点分布在十四座城市，均提供系列实物试用与旧物检查服务。部分体验点还设有声景播放区，用于展示玖玖玖久久九专注声景系列的长期环境音作品。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="join" aria-labelledby="joinTitle">
+  <div class="wrap">
+    <div class="join">
+      <div>
+        <h2 id="joinTitle">加入玖玖玖久久九的长期社区</h2>
+        <p>留下你的邮箱，我们将定期发送玖玖玖久久九品牌日志节选、修复工坊预约提醒与创作者计划进度。我们不频繁打扰，也不转发第三方信息。</p>
+      </div>
+      <div>
+        <form class="join-form" id="joinForm" novalidate>
+          <label class="skip" for="joinEmail">邮箱地址</label>
+          <input id="joinEmail" type="email" placeholder="请输入邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+        </form>
+        <p class="join-note" id="joinNote" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>玖玖玖久久九</h4>
+        <p style="color:#9db2c7;font-size:.92rem">玖玖玖久久九是一个围绕长久使用与稳定表达展开的品牌。我们记录材料、器物与人之间的时间关系，把耐心做成日常。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <a href="#story">品牌故事</a>
+        <a href="#series">作品系列</a>
+        <a href="#journal">品牌日志</a>
+        <a href="#people">创作者</a>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <a href="#join">加入社区</a>
+        <a href="#faq">常见问题</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 玖玖玖久久九 · 保留所有权利</span>
+      <span>玖玖玖久久九品牌官方站点 · 内容更新于 2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('siteNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#seriesGrid .card');
+  var searchInput=document.getElementById('seriesSearch');
+  var resultNote=document.getElementById('resultNote');
+  var noResult=document.getElementById('noResult');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tagOk=currentFilter==='all'||card.dataset.tag===currentFilter;
+      var text=(card.dataset.keywords+' '+card.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var ok=tagOk&&kwOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    resultNote.textContent='共显示 '+shown+' 个玖玖玖久久九系列';
+    noResult.style.display=shown===0?'block':'none';
+  }
+  chips.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      chips.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentFilter=btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base=parseInt(btn.dataset.count,10)||0;
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.textContent=(active?'赞 '+(base+1):'赞 '+base);
+      showToast(active?'感谢你的点赞':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.textContent=active?'已收藏':'收藏';
+      showToast(active?'已加入收藏列表':'已取消收藏');
+    });
+  });
+
+  /* 订阅表单 */
+  var form=document.getElementById('joinForm');
+  var email=document.getElementById('joinEmail');
+  var note=document.getElementById('joinNote');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      note.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      note.style.color='#ffd79a';
+      email.focus();
+      return;
+    }
+    note.textContent='订阅成功，欢迎加入玖玖玖久久九社区。';
+    note.style.color='#b8e3c0';
+    email.value='';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
